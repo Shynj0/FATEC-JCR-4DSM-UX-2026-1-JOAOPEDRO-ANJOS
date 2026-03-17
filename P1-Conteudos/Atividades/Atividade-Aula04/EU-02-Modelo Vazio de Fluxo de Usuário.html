@@ -2,84 +2,135 @@
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
-  <title>Modelo Vazio de Fluxo de Usuário</title>
+  <title>Fluxo de Usuário - Vitor (Agricultor)</title>
   <style>
     body {
-      font-family: Arial, sans-serif;
-      background: #f9f9f9;
-      padding: 20px;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f4f7f6;
+      padding: 40px;
+      color: #333;
+    }
+    h1, h2 {
+      text-align: center;
+      color: #2c3e50;
     }
     .flow {
       display: flex;
       flex-direction: column;
       align-items: center;
       gap: 10px;
+      margin-bottom: 50px;
     }
     .step {
       background: #ffffff;
-      padding: 12px 20px;
+      padding: 15px 25px;
       border-radius: 8px;
-      border: 2px dashed #888;
-      min-width: 250px;
+      border: 2px solid #3498db;
+      min-width: 300px;
+      max-width: 450px;
       text-align: center;
-      font-weight: bold;
-      color: #555;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    }
+    .step span {
+      display: block;
+      font-size: 0.85em;
+      font-weight: normal;
+      color: #7f8c8d;
+      margin-top: 5px;
     }
     .arrow {
-      font-size: 20px;
-      color: #888;
+      font-size: 24px;
+      color: #3498db;
+      font-weight: bold;
     }
     .decision {
-      background: #fdfdfd;
-      border: 2px dashed #ff9800;
+      background: #fff3e0;
+      border: 2px solid #ff9800;
+      border-radius: 50px; /* Estilo diferenciado para decisão */
     }
     .branch {
       display: flex;
-      gap: 40px;
-      margin-top: 10px;
-      margin-bottom: 10px;
+      gap: 60px;
+      justify-content: center;
+      align-items: flex-start;
+      margin-top: 20px;
+    }
+    .sentiment {
+      font-style: italic;
+      color: #27ae60 !important;
+      font-weight: bold;
     }
   </style>
 </head>
 <body>
-  <h1>📌 Modelo Vazio de Fluxo de Usuário</h1>
+  <h1>📌 Fluxo de Usuário: Vitor (30 anos, Agricultor)</h1>
+  <p style="text-align: center;"><b>Objetivo:</b> Ter informações climáticas e receber alertas de situações extremas.</p>
 
-  <h2>Fluxo Linear (Exemplo para Preenchimento)</h2>
+  <hr>
+
+  <h2>1. Jornada Principal (Fluxo Linear)</h2>
   <div class="flow">
-    <div class="step">[Início]</div>
+    <div class="step">
+      <strong>Início: Abre o App</strong>
+      <span>Vitor nota falta de chuva e abre o app.</span>
+      <span class="sentiment">Sentimento: Curioso</span>
+    </div>
     <div class="arrow">↓</div>
-    <div class="step">[Etapa 1]</div>
+    <div class="step">
+      <strong>Etapa 1: Acesso ao Menu</strong>
+      <span>Localização ativa, app abre direto no menu.</span>
+      <span class="sentiment">Sentimento: Neutro</span>
+    </div>
     <div class="arrow">↓</div>
-    <div class="step">[Etapa 2]</div>
+    <div class="step">
+      <strong>Etapa 2: Consulta de Previsão</strong>
+      <span>Seleciona previsão mensal para planejar cuidados.</span>
+      <span><i>Sistema: Exibe calendário com previsão de chuva.</i></span>
+      <span class="sentiment">Sentimento: Surpreso</span>
+    </div>
     <div class="arrow">↓</div>
-    <div class="step">[Etapa 3]</div>
+    <div class="step">
+      <strong>Etapa 3: Sugestão de Widget</strong>
+      <span>Nota sequência de chuvas futuras.</span>
+      <span><i>Sistema: Sugere widget para tela inicial.</i></span>
+      <span class="sentiment">Sentimento: Confiante</span>
+    </div>
     <div class="arrow">↓</div>
-    <div class="step">[Fim]</div>
+    <div class="step">
+      <strong>Fim: Compartilhamento</strong>
+      <span>Vitor compartilha dados com colegas de trabalho.</span>
+      <span class="sentiment">Sentimento: Satisfeito</span>
+    </div>
   </div>
 
-  <h2>Fluxo com Decisão (Exemplo para Preenchimento)</h2>
+  <hr>
+
+  <h2>2. Detalhe de Decisão: Salvar Arquivos</h2>
   <div class="flow">
-    <div class="step">[Início]</div>
+    <div class="step">Consulta previsões detalhadas</div>
     <div class="arrow">↓</div>
-    <div class="step">[Etapa inicial]</div>
-    <div class="arrow">↓</div>
-    <div class="step decision">[Decisão: Condição?]</div>
+    <div class="step decision">
+      <strong>Decisão: Aceitar acesso aos arquivos?</strong>
+    </div>
+    
     <div class="branch">
       <div class="flow">
-        <div class="step">[Caminho A]</div>
-        <div class="arrow">↓</div>
-        <div class="step">[Resultado A]</div>
-        <div class="arrow">↓</div>
-        <div class="step">[Fim A]</div>
+        <div class="arrow">↙ SIM</div>
+        <div class="step">
+          <strong>Caminho A: Download</strong>
+          <span>Realiza o download dos arquivos com as previsões buscadas.</span>
+        </div>
       </div>
+
       <div class="flow">
-        <div class="step">[Caminho B]</div>
-        <div class="arrow">↓</div>
-        <div class="step">[Resultado B]</div>
-        <div class="arrow">↓</div>
-        <div class="step">[Fim B]</div>
+        <div class="arrow">↘ NÃO</div>
+        <div class="step">
+          <strong>Caminho B: Recusa</strong>
+          <span>Não baixa o arquivo, mas usa notificações e widgets para acompanhar.</span>
+        </div>
       </div>
     </div>
   </div>
+
 </body>
 </html>
